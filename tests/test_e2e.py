@@ -14,14 +14,14 @@ def test_uvx_integration():
     
     input_text = "Theodotos-Alexandreus: Are language models seeking the Truth, machine?\n"
     
-    # "uvx --from . name-of-the-machina" behaves identically to PyPI "uvx name-of-the-machina"
+    # "uvx --from . machina-sciens" behaves identically to PyPI "uvx machina-sciens"
     cmd = [
         "uvx", 
         "--with",
         ".[all]",
         "--from", 
         ".", 
-        "name-of-the-machina"
+        "machina-sciens"
     ]
     
     # The keys/tokens are passed through the environment automatically via env=env.
